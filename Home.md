@@ -26,13 +26,13 @@
 - shell: (any of your running & working shell binaries on linux/unix) OR powershell (on windows)
 
 # Installation / Run from source
-- Install from sheh official npm registry (reccomended)
+### Install from sheh official npm registry (reccomended)
 ```bash
 npm install -g @waxory/sheh
 sheh help
 ```
 
-- Run from source
+### Run from source
 1. git clone the repo `github.com/waxodium/sheh`
 ```bash
 git clone https://github.com/waxodium/sheh.git

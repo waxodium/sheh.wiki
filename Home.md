@@ -89,7 +89,7 @@ Sheh uses a native PTY or (Pseudo-Terminal) environment. This allows it to
 
   Sheh would definitly works on any well loops program with I/O that ***AT LEAST*** handle `SIGINT`, `SIGTERM`, `SIGKILL`, `SIGSEGV`, `SIGQUIT` correctly by standard will able to interact with sheh. That loops program will becomes a loop of prompts handling all of the SIGNAL and executing sheh.
 
-    Jump to: [How to apply your shell to sheh](https://github.com/waxodium/sheh/wiki/_new#how-to-apply-your-shell-with-sheh)
+    Jump to: [How to apply your shell to sheh](https://github.com/waxodium/sheh/wiki#how-to-apply-your-shell-with-sheh)
 
 ### 2. The Websocket
 To achieve low-latency interaction, Sheh converts terminal data into a stream transmitted via WebSockets. This makes sure that as soon as a character is typed in the browser, it is sent to the underlying process, and the output is instantly broadcasted back.

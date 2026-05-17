@@ -110,5 +110,5 @@ Finally on the client side, Sheh uses xterm.js and some custom written UX to ren
 
 The UI source wrote on `./public/index.html` ([goto index.html](https://github.com/waxodium/sheh/blob/main/public/index.html))
 
-# How to apply your shell with sheh
+# How to apply your shell to sheh
 To apply your custom shell, your program has to follow the ***at minimum*** standard to be able to use Sheh. It needs just `SIGINT`, `SIGTERM`, and `SIGKILL`, along with a looped user input-reader and raw outputting support, to allow Sheh to function correctly. Thus, it's not a guarantee, but it has been proven that unique custom-written shells can also apply Sheh's logic showcased from the [niche shells supports list](https://github.com/waxodium/sheh/tree/main#shells-support) with just any programming language that able to follow the ***at minimum*** standard as their program.

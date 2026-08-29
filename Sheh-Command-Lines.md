@@ -1,25 +1,40 @@
-# Sheh CLI documentations
-Shell Exposed HTTP uses Commander.js as the command line interface and managing command lines.
+# Sheh CLI Documentation
 
-### Example Usage
-```
-sheh help shell
-sheh server --child 3
-```
+Shell Exposed HTTP uses an independent command line engine and parsing, similar to Git-style commands.
 
-### Usage
-```
-sheh [options] [command]
+## Usage
+
+```bash
+sheh [global-options] <command> [options] [<args>]
 ```
 
-### Options
-- `-v`, `--version`    display sheh local version
-- `-h`, `--help`       show the manual
+### Examples:
 
-### Commands 
-- `help [command]`:   show the quick manual or display info about the command
-- `version`:          print sheh local version
-- `shell`:            show sheh detected shell
-- `server`:           manage sheh servers
-    - `--child [number]`: start sheh with the amount as `[number]` simultaneously, on CTRL-C kills every process child
+```bash
+sheh help server
+sheh server --port=9080
+sheh shell
+sheh --version
+```
+
+
+## Global Options
+
+* `-h, --help`: Show help information
+* `-v, --version`: Display Shell Exposed HTTP version
+
+## Commands
+
+### `server`
+Starts the local HTTP server instance. This allow you to use your terminal through the browser
+
+**Default Port** is set to `8080`, and increment PORT by one when the default is busy.
+
+**Command Flags:**
+* `--port <PORT>`: Set a custom port for the server instance on launch.
+
+### `shell`
+Prints the detected command line interpreter then exit.
+
+---
 

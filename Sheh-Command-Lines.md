@@ -22,6 +22,7 @@ sheh --version
 
 * `-h, --help`: Show help information
 * `-v, --version`: Display Shell Exposed HTTP version
+* `-f, --font <FONT>`: Change xterm displaying font on runtime, default is monospace. This global option only read font-family name string, it is unable to read any font files 
 
 ## Commands
 
